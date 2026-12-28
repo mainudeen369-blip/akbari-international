@@ -1,0 +1,35 @@
+export function SectionHeading({
+  eyebrow,
+  title,
+  text,
+  light = false,
+}: {
+  eyebrow: string;
+  title: string;
+  text?: string;
+  light?: boolean;
+}) {
+  return (
+    <div className="mx-auto max-w-3xl text-center">
+      <p
+        className={`text-xs font-bold uppercase tracking-[0.22em] ${
+          light ? "text-gold-300" : "text-gold-600"
+        }`}
+      >
+        {eyebrow}
+      </p>
+      <h2
+        className={`mt-3 font-display text-4xl sm:text-5xl ${
+          light ? "text-white" : "text-green-900"
+        }`}
+      >
+        {title}
+      </h2>
+      {text ? (
+        <p className={`mt-4 text-base leading-8 ${light ? "text-white/80" : "text-muted"}`}>
+          {text}
+        </p>
+      ) : null}
+    </div>
+  );
+}

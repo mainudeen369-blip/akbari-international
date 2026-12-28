@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  --green-950: #041910;
+  --green-900: #07261a;
+  --green-800: #0b3a28;
+  --green-700: #125338;
+  --green-600: #1a6b48;
+  --gold-300: #f0d78a;
+  --gold-400: #e0c36a;
+  --gold-500: #c9a227;
+  --gold-600: #a7841c;
+  --cream: #f7f1e4;
+  --cream-50: #fbf7ef;
+  --ink: #142019;
+  --muted: #5d6b62;
+  --line: rgba(201, 162, 39, 0.28);
+  --shadow: 0 24px 60px rgba(4, 25, 16, 0.16);
+}
+
+@theme inline {
+  --color-green-950: var(--green-950);
+  --color-green-900: var(--green-900);
+  --color-green-800: var(--green-800);
+  --color-green-700: var(--green-700);
+  --color-green-600: var(--green-600);
+  --color-gold-300: var(--gold-300);
+  --color-gold-400: var(--gold-400);
+  --color-gold-500: var(--gold-500);
+  --color-gold-600: var(--gold-600);
+  --color-cream: var(--cream);
+  --color-cream-50: var(--cream-50);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream-50);
+  color: var(--ink);
+  font-family: var(--font-sans), "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: rgba(201, 162, 39, 0.28);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.container-page {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-500), transparent);
+}
+
+.pattern-overlay {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(201, 162, 39, 0.12), transparent 28%),
+    radial-gradient(circle at 80% 0%, rgba(255, 255, 255, 0.08), transparent 24%);
+}
+
+.card-lift {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #e8c96a, #c9a227);
+  color: #1a1404;
+  font-weight: 700;
+  padding: 0.85rem 1.4rem;
+  box-shadow: 0 10px 24px rgba(201, 162, 39, 0.28);
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: white;
+  font-weight: 600;
+  padding: 0.85rem 1.4rem;
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--green-800);
+  color: var(--green-800);
+  font-weight: 700;
+  padding: 0.8rem 1.3rem;
+}
+
+.input-field {
+  width: 100%;
+  border: 1px solid rgba(11, 58, 40, 0.14);
+  background: white;
+  border-radius: 0.9rem;
+  padding: 0.85rem 1rem;
+  color: var(--ink);
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: var(--gold-500);
+  box-shadow: 0 0 0 4px rgba(201, 162, 39, 0.16);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -40px;
+  z-index: 80;
+  background: var(--gold-500);
+  color: #1a1404;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
