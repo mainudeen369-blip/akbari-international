@@ -48,7 +48,7 @@ export function Hero() {
   const slide = slides[index];
 
   return (
-    <section className="relative overflow-hidden bg-green-950 text-white">
+    <section className="relative z-0 overflow-hidden bg-green-950 text-white">
       {slides.map((item, slideIndex) => (
         <div
           key={item.image}

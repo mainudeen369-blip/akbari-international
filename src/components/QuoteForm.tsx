@@ -44,7 +44,7 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
   return (
     <form
       onSubmit={onSubmit}
-      className={`relative z-50 rounded-[1.6rem] border border-gold-500/30 bg-white/95 p-5 shadow-[0_24px_60px_rgba(4,25,16,0.18)] backdrop-blur ${
+      className={`relative z-10 rounded-[1.6rem] border border-gold-500/30 bg-white/95 p-5 shadow-[0_24px_60px_rgba(4,25,16,0.18)] backdrop-blur ${
         compact ? "" : "md:p-6"
       }`}
     >

@@ -11,7 +11,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50">
+    <header className="sticky top-0 z-[70] isolate bg-cream-50">
       <div className="bg-green-950 text-cream">
         <div className="container-page flex items-center justify-between gap-2 py-2 text-xs sm:text-sm">
           <div className="flex items-center gap-x-3 sm:gap-x-4">
@@ -40,7 +40,7 @@ export function Header() {
         </div>
       </div>
 
-      <div className="border-b border-gold-500/20 bg-cream-50/95 backdrop-blur">
+      <div className="border-b border-gold-500/20 bg-cream-50">
         <div className="container-page flex items-center justify-between gap-4 py-3">
           <Logo />
           <nav className="hidden items-center gap-5 xl:flex" aria-label="Primary">
