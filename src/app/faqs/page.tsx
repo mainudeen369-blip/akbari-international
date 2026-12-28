@@ -31,6 +31,10 @@ export default function FaqsPage() {
         text="Clear answers on packages, inclusions, offices and booking. For anything personal to your family, call or WhatsApp us."
         image="/images/hero-madinah.jpg"
         alt="Masjid an-Nabawi"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/faqs", label: "FAQs" },
+        ]}
       />
       <section className="container-page max-w-3xl py-16">
         <FaqList />

@@ -77,7 +77,7 @@ export default function HomePage() {
         <SectionHeading
           eyebrow="Hajj 2027"
           title="Bookings are now open"
-          text="Two shifting Hajj packages from Bengaluru, with the itinerary, hotels and inclusions published for this season."
+          text="Two shifting Hajj packages from Bengaluru, with the itinerary, hotels and inclusions published for this season. Hurry up! Limited slots."
         />
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
           {hajjPackages.map((item) => (
@@ -113,6 +113,7 @@ export default function HomePage() {
         </div>
         <div>
           <SectionHeading
+            align="left"
             eyebrow="Why Akbari"
             title="Every Hajj is our responsibility"
             text="We don't just arrange journeys, we serve dreams. Patience, sincerity and trust guide every booking, briefing and day on the ground."
@@ -180,6 +181,7 @@ export default function HomePage() {
         <div className="container-page grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <SectionHeading
+              align="left"
               eyebrow="Questions"
               title="Clear answers before you book"
               text="If you need a detail that is not listed here, send it on WhatsApp and we will confirm it for your group."

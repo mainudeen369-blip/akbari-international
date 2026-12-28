@@ -42,6 +42,10 @@ export default function ZiyaratPage() {
         text="Makkah, Taif and Madinah ziyarat are part of our Hajj packages, and can be included in your Umrah plan."
         image="/images/ziyarat-makkah.jpg"
         alt="Historic landscape around Makkah"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/ziyarat", label: "Ziyarat" },
+        ]}
       />
       <section className="container-page py-20">
         <SectionHeading

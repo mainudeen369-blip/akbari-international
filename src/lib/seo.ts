@@ -52,6 +52,21 @@ export function pageMetadata({
   };
 }
 
+export function breadcrumbJsonLd(
+  items: { name: string; path: string }[],
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: `${siteUrl}${item.path}`,
+    })),
+  };
+}
+
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
@@ -59,7 +74,7 @@ export function organizationJsonLd() {
     name: site.name,
     alternateName: site.shortName,
     url: siteUrl,
-    logo: `${siteUrl}/logo.jpg`,
+    logo: `${siteUrl}/images/logo-mark.jpg`,
     image: `${siteUrl}/og.jpg`,
     description: `${site.tagline}. Hajj and Umrah packages from Mandya, Bengaluru and Mysuru.`,
     telephone: site.phones.map((phone) => phone.tel),

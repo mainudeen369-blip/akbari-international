@@ -2,7 +2,7 @@ import { whatsappUrl } from "@/data/site";
 
 export function WhatsAppFloat() {
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col gap-3">
+    <div className="fixed bottom-4 right-4 z-40 flex flex-col gap-3 sm:bottom-5 sm:right-5">
       <a
         href="tel:+918197237901"
         className="flex h-12 w-12 items-center justify-center rounded-full bg-green-800 text-white shadow-lg"

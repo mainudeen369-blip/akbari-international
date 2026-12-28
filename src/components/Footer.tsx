@@ -56,6 +56,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/umrah/family-umrah" className="hover:text-gold-300">
+                Family Umrah
+              </Link>
+            </li>
+            <li>
               <Link href="/umrah/ramadan-umrah-2027" className="hover:text-gold-300">
                 Ramadan Umrah 2027
               </Link>
@@ -89,7 +94,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col gap-2 py-5 text-xs text-cream/70 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+          <p>© 2026 {site.name}. All rights reserved.</p>
           <p>Patience · Sincerity · Trust</p>
         </div>
       </div>

@@ -3,14 +3,16 @@ export function SectionHeading({
   title,
   text,
   light = false,
+  align = "center",
 }: {
   eyebrow: string;
   title: string;
   text?: string;
   light?: boolean;
+  align?: "center" | "left";
 }) {
   return (
-    <div className="mx-auto max-w-3xl text-center">
+    <div className={`max-w-3xl ${align === "left" ? "text-left" : "mx-auto text-center"}`}>
       <p
         className={`text-xs font-bold uppercase tracking-[0.22em] ${
           light ? "text-gold-300" : "text-gold-600"

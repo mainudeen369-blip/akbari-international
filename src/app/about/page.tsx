@@ -21,6 +21,10 @@ export default function AboutPage() {
         text="Alhamdulillah, we serve the guests of Allah with love, care and responsibility from our offices in Mandya, Bengaluru and Mysuru."
         image="/images/pilgrims-group.jpg"
         alt="Pilgrims with a group leader near the Kaaba"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/about", label: "About" },
+        ]}
       />
       <section className="container-page grid items-center gap-10 py-20 lg:grid-cols-2">
         <div>

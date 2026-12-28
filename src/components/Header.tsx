@@ -13,8 +13,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50">
       <div className="bg-green-950 text-cream">
-        <div className="container-page flex flex-wrap items-center justify-between gap-2 py-2 text-xs sm:text-sm">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <div className="container-page flex items-center justify-between gap-2 py-2 text-xs sm:text-sm">
+          <div className="flex items-center gap-x-3 sm:gap-x-4">
             <a href={`tel:${site.phones[0].tel}`} className="hover:text-gold-300">
               {site.phones[0].display}
             </a>
@@ -22,7 +22,8 @@ export function Header() {
               href={whatsappUrl("Assalamu alaikum, I would like to enquire about Hajj or Umrah.")}
               className="hover:text-gold-300"
             >
-              WhatsApp {site.phones[1].display}
+              <span className="sm:hidden">{site.phones[1].display}</span>
+              <span className="hidden sm:inline">WhatsApp {site.phones[1].display}</span>
             </a>
           </div>
           <div className="flex items-center gap-4">
@@ -31,7 +32,7 @@ export function Header() {
               href={site.instagram}
               target="_blank"
               rel="noreferrer"
-              className="hover:text-gold-300"
+              className="hidden hover:text-gold-300 sm:inline"
             >
               Instagram
             </a>
@@ -42,7 +43,7 @@ export function Header() {
       <div className="border-b border-gold-500/20 bg-cream-50/95 backdrop-blur">
         <div className="container-page flex items-center justify-between gap-4 py-3">
           <Logo />
-          <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-5 xl:flex" aria-label="Primary">
             {navLinks.map((link) => {
               const active =
                 link.href === "/"
@@ -52,7 +53,7 @@ export function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-sm font-semibold tracking-wide ${
+                  className={`whitespace-nowrap text-sm font-semibold tracking-wide ${
                     active ? "text-gold-600" : "text-green-900 hover:text-gold-600"
                   }`}
                 >
@@ -62,12 +63,12 @@ export function Header() {
             })}
           </nav>
           <div className="flex items-center gap-3">
-            <Link href="/contact" className="btn-gold hidden sm:inline-flex">
+            <Link href="/contact" className="btn-gold hidden whitespace-nowrap md:inline-flex">
               Book Now
             </Link>
             <button
               type="button"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-green-800/20 lg:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-green-800/20 xl:hidden"
               aria-expanded={open}
               aria-controls="mobile-nav"
               onClick={() => setOpen((value) => !value)}
@@ -84,7 +85,7 @@ export function Header() {
         {open ? (
           <nav
             id="mobile-nav"
-            className="container-page grid gap-2 border-t border-gold-500/20 py-4 lg:hidden"
+            className="container-page grid gap-2 border-t border-gold-500/20 py-4 xl:hidden"
             aria-label="Mobile"
           >
             {navLinks.map((link) => (

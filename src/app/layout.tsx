@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -49,8 +49,14 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: "/images/logo-mark.jpg",
-    apple: "/images/logo-mark.jpg",
+    apple: "/apple-touch-icon.jpg",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#07261a",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -62,7 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <JsonLd data={organizationJsonLd()} />
         <Header />
-        <main id="main" className="flex-1">
+        <main id="main" className="flex-1 pb-24">
           {children}
         </main>
         <Footer />

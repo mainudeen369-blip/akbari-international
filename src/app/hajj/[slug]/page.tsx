@@ -1,11 +1,10 @@
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { QuoteForm } from "@/components/QuoteForm";
 import { formatInr, siteUrl } from "@/data/site";
 import { getPackage, hajjPackages } from "@/data/packages";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -33,6 +32,13 @@ export default async function HajjDetailPage({ params }: Props) {
   return (
     <>
       <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Hajj 2027", path: "/hajj" },
+          { name: item.name, path: `/hajj/${item.slug}` },
+        ])}
+      />
+      <JsonLd
         data={{
           "@context": "https://schema.org",
           "@type": "Product",
@@ -55,6 +61,11 @@ export default async function HajjDetailPage({ params }: Props) {
         text={item.summary}
         image={item.image}
         alt={item.imageAlt}
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/hajj", label: "Hajj 2027" },
+          { href: `/hajj/${item.slug}`, label: item.shortName },
+        ]}
       />
       <section className="container-page grid gap-10 py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
@@ -63,6 +74,14 @@ export default async function HajjDetailPage({ params }: Props) {
             {item.price ? formatInr(item.price) : "Enquire"}
           </p>
           <p className="mt-2 text-muted">Departure: {item.departure}</p>
+          <p className="mt-3 text-sm font-semibold uppercase tracking-[0.16em] text-gold-600">
+            Hurry up! Limited slots
+          </p>
+          {item.hotels ? (
+            <p className="mt-3 text-sm leading-7 text-muted">
+              Hotels: {item.hotels.join(" · ")}
+            </p>
+          ) : null}
           <h2 className="mt-10 font-display text-4xl text-green-900">Itinerary</h2>
           <ol className="mt-6 space-y-4">
             {item.itinerary.map((step, index) => (
@@ -83,15 +102,6 @@ export default async function HajjDetailPage({ params }: Props) {
               </li>
             ))}
           </ul>
-          <div className="relative mt-10 h-72 overflow-hidden rounded-[1.5rem]">
-            <Image
-              src="/images/hajj-2027-flyer.jpg"
-              alt="Akbari International Hajj 2027 package announcement"
-              fill
-              className="object-cover object-top"
-              sizes="(max-width: 1024px) 100vw, 60vw"
-            />
-          </div>
         </div>
         <QuoteForm defaultPackage={item.slug} />
       </section>

@@ -55,15 +55,15 @@ export const packages: TravelPackage[] = [
     ],
     itinerary: [
       {
-        title: "4 nights / 5 days — Aziziyah / Batha Quraish",
+        title: "4 nights / 5 days — Azizia / Bata Qureshi",
         detail: "Arrival stay in Makkah before the Hajj days begin.",
       },
       {
-        title: "5 days Hajj — C Category Zone 5 Mina",
+        title: "5 days Hajj — C Category Zone 5 Moullem",
         detail: "The sacred days of Hajj with group guidance and support.",
       },
       {
-        title: "4 nights / 5 days — Aziziyah / Batha Quraish",
+        title: "4 nights / 5 days — Azizia / Bata Qureshi",
         detail: "Return to Makkah after the Hajj rites.",
       },
       {
@@ -101,15 +101,15 @@ export const packages: TravelPackage[] = [
     ],
     itinerary: [
       {
-        title: "4 nights / 5 days — Aziziyah / Batha Quraish",
+        title: "4 nights / 5 days — Azizia / Bata Qureshi",
         detail: "Arrival stay in Makkah before the Hajj days begin.",
       },
       {
-        title: "5 days Hajj — C Category Zone 5 Mina",
+        title: "5 days Hajj — C Category Zone 5 Moullem",
         detail: "The sacred days of Hajj with group guidance and support.",
       },
       {
-        title: "4 nights / 5 days — Aziziyah / Batha Quraish",
+        title: "4 nights / 5 days — Azizia / Bata Qureshi",
         detail: "Return to Makkah after the Hajj rites.",
       },
       {

@@ -37,16 +37,20 @@ export default function GalleryPage() {
         text="Sacred places, group care and the details that make a pilgrimage feel held."
         image="/images/mina-tents.jpg"
         alt="Mina tents during Hajj"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/gallery", label: "Gallery" },
+        ]}
       />
-      <section className="container-page columns-1 gap-4 py-16 sm:columns-2 lg:columns-3">
+      <section className="container-page grid gap-4 py-16 sm:grid-cols-2 lg:grid-cols-3">
         {photos.map((photo) => (
-          <figure key={photo.src} className="mb-4 break-inside-avoid overflow-hidden rounded-2xl">
+          <figure key={photo.src} className="overflow-hidden rounded-2xl bg-green-950">
             <Image
               src={photo.src}
               alt={photo.alt}
               width={900}
               height={700}
-              className="h-auto w-full object-cover"
+              className="h-64 w-full object-cover"
             />
             <figcaption className="sr-only">{photo.alt}</figcaption>
           </figure>

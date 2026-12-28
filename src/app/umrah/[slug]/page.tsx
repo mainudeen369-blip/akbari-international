@@ -1,8 +1,9 @@
 import { notFound } from "next/navigation";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { QuoteForm } from "@/components/QuoteForm";
 import { getPackage, umrahPackages } from "@/data/packages";
-import { pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -29,12 +30,24 @@ export default async function UmrahDetailPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Umrah", path: "/umrah" },
+          { name: item.name, path: `/umrah/${item.slug}` },
+        ])}
+      />
       <PageHero
         eyebrow={item.eyebrow}
         title={item.name}
         text={item.summary}
         image={item.image}
         alt={item.imageAlt}
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/umrah", label: "Umrah" },
+          { href: `/umrah/${item.slug}`, label: item.shortName },
+        ]}
       />
       <section className="container-page grid gap-10 py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <div>

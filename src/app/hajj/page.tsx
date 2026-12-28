@@ -20,9 +20,13 @@ export default function HajjPage() {
       <PageHero
         eyebrow="Hajj 2027"
         title="Bookings are now open"
-        text="Choose Akbari Golden or Akbari Platinum. Both are shifting packages with return flights from Bengaluru, ziyarat, meals and experienced moulvis."
+        text="Choose Akbari Golden or Akbari Platinum. Both are shifting packages with return flights from Bengaluru, ziyarat, meals and experienced moulvis. Hurry up! Limited slots."
         image="/images/hero-hajj.jpg"
         alt="Pilgrims on the plains of Arafat"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/hajj", label: "Hajj 2027" },
+        ]}
       />
       <section className="container-page py-20">
         <SectionHeading

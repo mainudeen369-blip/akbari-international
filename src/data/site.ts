@@ -1,6 +1,15 @@
-export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "http://localhost:3000";
+function resolveSiteUrl() {
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
+  if (explicit) return explicit;
+
+  const vercelHost =
+    process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+  if (vercelHost) return `https://${vercelHost.replace(/\/$/, "")}`;
+
+  return "http://localhost:3000";
+}
+
+export const siteUrl = resolveSiteUrl();
 
 export const site = {
   name: "Akbari International Tours and Travels",
@@ -10,6 +19,7 @@ export const site = {
   promise: "We don't just arrange journeys, we serve dreams.",
   values: ["Patience", "Sincerity", "Trust"] as const,
   motto: "Your Trust, Our Commitment.",
+  limitedSlots: "Hurry up! Limited slots",
   blessing:
     "Alhamdulillah, serving the guests of Allah with love, care and responsibility.",
   instagram: "https://www.instagram.com/akbariinternational/",

@@ -18,6 +18,10 @@ export default function PrivacyPage() {
         text="We collect only what we need to respond to your Hajj or Umrah enquiry."
         image="/images/hero-madinah.jpg"
         alt="Madinah"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/privacy", label: "Privacy Policy" },
+        ]}
       />
       <article className="container-page max-w-3xl space-y-5 py-16 text-base leading-8 text-muted">
         <p>

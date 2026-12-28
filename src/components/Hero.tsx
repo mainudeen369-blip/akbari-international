@@ -48,7 +48,7 @@ export function Hero() {
   const slide = slides[index];
 
   return (
-    <section className="relative isolate overflow-hidden bg-green-950 text-white">
+    <section className="relative overflow-hidden bg-green-950 text-white">
       {slides.map((item, slideIndex) => (
         <div
           key={item.image}
@@ -66,15 +66,18 @@ export function Hero() {
           />
         </div>
       ))}
-      <div className="absolute inset-0 bg-gradient-to-r from-green-950/88 via-green-950/62 to-green-950/35" />
-      <div className="container-page relative grid items-center gap-8 py-16 lg:grid-cols-[1.15fr_0.85fr] lg:py-24">
+      <div className="absolute inset-0 bg-gradient-to-r from-green-950/78 via-green-950/48 to-green-950/28" />
+      <div className="container-page relative grid items-center gap-8 py-16 pb-28 lg:grid-cols-[1.15fr_0.85fr] lg:py-24">
         <div className="max-w-2xl">
           <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold-300">
             {slide.eyebrow}
           </p>
-          <h1 className="mt-4 font-display text-5xl leading-[1.05] sm:text-6xl">
-            {slide.title}
+          <h1 className="sr-only">
+            Akbari International Hajj and Umrah packages from Karnataka
           </h1>
+          <p className="mt-4 font-display text-5xl leading-[1.05] sm:text-6xl">
+            {slide.title}
+          </p>
           <p className="mt-5 max-w-xl text-base leading-8 text-white/85 sm:text-lg">
             {slide.text}
           </p>

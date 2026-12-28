@@ -23,6 +23,10 @@ export default function UmrahPage() {
         text="Tell us your dates, group size and hotel preference. We will confirm a clear Umrah plan from our Karnataka offices."
         image="/images/hero-kaaba.jpg"
         alt="The Kaaba and Masjid al-Haram"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/umrah", label: "Umrah" },
+        ]}
       />
       <section className="container-page py-20">
         <SectionHeading

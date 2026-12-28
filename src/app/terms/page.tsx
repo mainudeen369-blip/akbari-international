@@ -18,6 +18,10 @@ export default function TermsPage() {
         text="Package prices, hotels and seats are confirmed in writing at the time of booking."
         image="/images/hero-hajj.jpg"
         alt="Hajj"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/terms", label: "Terms of Service" },
+        ]}
       />
       <article className="container-page max-w-3xl space-y-5 py-16 text-base leading-8 text-muted">
         <p>

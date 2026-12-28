@@ -8,19 +8,19 @@ export function Logo({ light = false }: { light?: boolean }) {
       <Image
         src="/images/logo-mark.jpg"
         alt=""
-        width={52}
-        height={52}
-        className="h-12 w-12 rounded-full object-cover ring-2 ring-gold-500/70"
+        width={56}
+        height={56}
+        className="h-11 w-11 shrink-0 rounded-full object-cover ring-2 ring-gold-500/70 sm:h-14 sm:w-14"
         priority
       />
-      <span className="leading-tight">
+      <span className="min-w-0 leading-tight">
         <span
-          className={`block font-display text-xl tracking-wide ${light ? "text-white" : "text-green-900"}`}
+          className={`block whitespace-nowrap font-display text-base leading-none tracking-wide sm:text-xl ${light ? "text-white" : "text-green-900"}`}
         >
           Akbari International
         </span>
         <span
-          className={`block text-[11px] uppercase tracking-[0.18em] ${light ? "text-gold-300" : "text-gold-600"}`}
+          className={`mt-1 block whitespace-nowrap text-[10px] uppercase tracking-[0.16em] sm:text-[11px] sm:tracking-[0.18em] ${light ? "text-gold-300" : "text-gold-600"}`}
         >
           Tours and Travels
         </span>

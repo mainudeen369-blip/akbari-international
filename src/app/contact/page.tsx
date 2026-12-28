@@ -19,6 +19,10 @@ export default function ContactPage() {
         text="Call, WhatsApp or visit the office closest to you. Hajj 2027 bookings are open."
         image="/images/flight-journey.jpg"
         alt="Sunrise above the clouds on a journey"
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/contact", label: "Contact" },
+        ]}
       />
       <section className="container-page grid gap-10 py-16 lg:grid-cols-[0.9fr_1.1fr]">
         <div className="space-y-6">
