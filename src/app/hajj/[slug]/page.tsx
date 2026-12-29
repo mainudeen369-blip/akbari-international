@@ -89,7 +89,7 @@ export default async function HajjDetailPage({ params }: Props) {
                 <p className="text-xs font-bold uppercase tracking-wider text-gold-600">
                   Step {index + 1}
                 </p>
-                <h3 className="heading-glow mt-1 font-display text-2xl text-green-900">{step.title}</h3>
+                <h3 className="heading-glow mt-1 text-lg font-semibold text-green-900 sm:text-xl">{step.title}</h3>
                 <p className="mt-2 text-sm leading-7 text-muted">{step.detail}</p>
               </li>
             ))}
