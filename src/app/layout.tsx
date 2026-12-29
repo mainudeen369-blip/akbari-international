@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Outfit } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
+import { MotionRoot } from "@/components/MotionRoot";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { site, siteUrl } from "@/data/site";
 import { organizationJsonLd } from "@/lib/seo";
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <JsonLd data={organizationJsonLd()} />
+        <MotionRoot />
         <Header />
         <main id="main" className="flex-1 pb-24">
           {children}

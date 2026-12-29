@@ -37,12 +37,25 @@ const slides = [
 
 export function Hero() {
   const [index, setIndex] = useState(0);
+  const [parallax, setParallax] = useState(0);
 
   useEffect(() => {
     const timer = window.setInterval(() => {
       setIndex((current) => (current + 1) % slides.length);
     }, 7000);
     return () => window.clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+
+    const onScroll = () => {
+      setParallax(Math.min(window.scrollY, 420) * 0.22);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const slide = slides[index];
@@ -55,21 +68,22 @@ export function Hero() {
           className={`absolute inset-0 transition-opacity duration-700 ${
             slideIndex === index ? "opacity-100" : "opacity-0"
           }`}
+          style={{ transform: `translateY(${parallax}px)` }}
         >
           <Image
             src={item.image}
             alt={item.alt}
             fill
             priority={slideIndex === 0}
-            className="object-cover"
+            className={`object-cover ${slideIndex === index ? "hero-kenburns" : ""}`}
             sizes="100vw"
           />
         </div>
       ))}
       <div className="absolute inset-0 bg-gradient-to-r from-green-950/78 via-green-950/48 to-green-950/28" />
       <div className="container-page relative grid items-center gap-8 py-16 pb-28 lg:grid-cols-[1.15fr_0.85fr] lg:py-24">
-        <div className="max-w-2xl">
-          <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold-300">
+        <div key={slide.title} className="hero-copy max-w-2xl">
+          <p className="label-glow text-sm font-bold uppercase tracking-[0.22em] text-gold-300">
             {slide.eyebrow}
           </p>
           <h1 className="sr-only">
@@ -92,14 +106,14 @@ export function Hero() {
           <div className="mt-8 flex items-center gap-3">
             <button
               type="button"
-              className="rounded-full border border-white/30 px-3 py-1 text-sm"
+              className="rounded-full border border-white/30 px-3 py-1 text-sm transition hover:border-gold-300 hover:bg-white/10"
               onClick={() => setIndex((current) => (current - 1 + slides.length) % slides.length)}
             >
               Prev
             </button>
             <button
               type="button"
-              className="rounded-full border border-white/30 px-3 py-1 text-sm"
+              className="rounded-full border border-white/30 px-3 py-1 text-sm transition hover:border-gold-300 hover:bg-white/10"
               onClick={() => setIndex((current) => (current + 1) % slides.length)}
             >
               Next
@@ -110,8 +124,8 @@ export function Hero() {
                   key={item.image}
                   type="button"
                   aria-label={`Go to slide ${slideIndex + 1}`}
-                  className={`h-2.5 rounded-full ${
-                    slideIndex === index ? "w-8 bg-gold-400" : "w-2.5 bg-white/50"
+                  className={`h-2.5 rounded-full transition-all ${
+                    slideIndex === index ? "w-8 bg-gold-400" : "w-2.5 bg-white/50 hover:bg-gold-300"
                   }`}
                   onClick={() => setIndex(slideIndex)}
                 />
@@ -119,7 +133,9 @@ export function Hero() {
             </div>
           </div>
         </div>
-        <QuoteForm compact />
+        <div data-reveal="right">
+          <QuoteForm compact />
+        </div>
       </div>
     </section>
   );

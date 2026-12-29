@@ -66,7 +66,7 @@ export default function HomePage() {
       <section className="border-y border-gold-500/20 bg-green-900 py-6 text-cream">
         <div className="container-page grid gap-4 text-center sm:grid-cols-3">
           {site.values.map((value) => (
-            <p key={value} className="font-display text-2xl text-gold-300">
+            <p key={value} className="value-pill font-display text-2xl text-gold-300">
               {value}
             </p>
           ))}
@@ -102,7 +102,7 @@ export default function HomePage() {
       </section>
 
       <section className="container-page grid items-center gap-10 py-20 lg:grid-cols-2">
-        <div className="relative min-h-[420px] overflow-hidden rounded-[2rem]">
+        <div data-reveal="left" className="image-zoom relative min-h-[420px] overflow-hidden rounded-[2rem]">
           <Image
             src="/images/pilgrims-group.jpg"
             alt="Pilgrims walking together near Masjid al-Haram"
@@ -120,7 +120,7 @@ export default function HomePage() {
           />
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             {reasons.map((reason) => (
-              <div key={reason.title} className="rounded-2xl border border-gold-500/20 bg-white p-5">
+              <div key={reason.title} data-reveal className="soft-card rounded-2xl border border-gold-500/20 bg-white p-5">
                 <h3 className="font-display text-2xl text-green-900">{reason.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-muted">{reason.text}</p>
               </div>
@@ -141,7 +141,8 @@ export default function HomePage() {
             {includes.map((item) => (
               <div
                 key={item}
-                className="rounded-2xl border border-gold-500/25 bg-white/5 px-5 py-6 text-center"
+                data-reveal
+                className="soft-card rounded-2xl border border-gold-500/25 bg-white/5 px-5 py-6 text-center hover:bg-white/10"
               >
                 {item}
               </div>
@@ -158,8 +159,8 @@ export default function HomePage() {
         />
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {site.offices.map((office) => (
-            <article key={office.id} className="rounded-[1.5rem] border border-gold-500/20 bg-white p-6">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-gold-600">
+            <article key={office.id} data-reveal className="soft-card rounded-[1.5rem] border border-gold-500/20 bg-white p-6">
+              <p className="label-glow text-xs font-bold uppercase tracking-[0.18em] text-gold-600">
                 {office.role}
               </p>
               <h3 className="mt-2 font-display text-3xl text-green-900">{office.city}</h3>
@@ -168,7 +169,7 @@ export default function HomePage() {
                 href={mapsUrl(office.mapsQuery)}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-5 inline-flex font-semibold text-green-800"
+                className="mt-5 inline-flex font-semibold text-green-800 transition hover:text-gold-600"
               >
                 Open in Google Maps
               </a>

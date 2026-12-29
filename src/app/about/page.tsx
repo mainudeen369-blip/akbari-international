@@ -45,7 +45,7 @@ export default function AboutPage() {
             support is available on +91 80731 99525.
           </p>
         </div>
-        <div className="relative min-h-[380px] overflow-hidden rounded-[2rem]">
+        <div data-reveal="right" className="image-zoom relative min-h-[380px] overflow-hidden rounded-[2rem]">
           <Image
             src="/images/hero-madinah.jpg"
             alt="The Prophet's Mosque in Madinah"
@@ -58,7 +58,7 @@ export default function AboutPage() {
       <section className="bg-cream py-20">
         <div className="container-page grid gap-6 md:grid-cols-3">
           {site.values.map((value) => (
-            <article key={value} className="rounded-[1.5rem] bg-white p-8 text-center">
+            <article key={value} data-reveal className="soft-card rounded-[1.5rem] bg-white p-8 text-center">
               <h2 className="font-display text-4xl text-green-900">{value}</h2>
               <p className="mt-3 text-sm leading-7 text-muted">
                 {value === "Patience"

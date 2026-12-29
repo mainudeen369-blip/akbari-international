@@ -11,28 +11,28 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-[70] isolate bg-cream-50">
+    <header className="site-header sticky top-0 z-[70] isolate bg-cream-50">
       <div className="bg-green-950 text-cream">
         <div className="container-page flex items-center justify-between gap-2 py-2 text-xs sm:text-sm">
           <div className="flex items-center gap-x-3 sm:gap-x-4">
-            <a href={`tel:${site.phones[0].tel}`} className="hover:text-gold-300">
+            <a href={`tel:${site.phones[0].tel}`} className="header-chip">
               {site.phones[0].display}
             </a>
             <a
               href={whatsappUrl("Assalamu alaikum, I would like to enquire about Hajj or Umrah.")}
-              className="hover:text-gold-300"
+              className="header-chip"
             >
               <span className="sm:hidden">{site.phones[1].display}</span>
               <span className="hidden sm:inline">WhatsApp {site.phones[1].display}</span>
             </a>
           </div>
           <div className="flex items-center gap-4">
-            <span className="hidden sm:inline text-gold-300">{site.tagline}</span>
+            <span className="label-glow hidden text-gold-300 sm:inline-flex">{site.tagline}</span>
             <a
               href={site.instagram}
               target="_blank"
               rel="noreferrer"
-              className="hidden hover:text-gold-300 sm:inline"
+              className="header-chip hidden sm:inline"
             >
               Instagram
             </a>
@@ -40,7 +40,7 @@ export function Header() {
         </div>
       </div>
 
-      <div className="border-b border-gold-500/20 bg-cream-50">
+      <div className="header-main border-b border-gold-500/20 bg-cream-50">
         <div className="container-page flex items-center justify-between gap-4 py-3">
           <Logo />
           <nav className="hidden items-center gap-5 xl:flex" aria-label="Primary">
@@ -53,8 +53,8 @@ export function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`whitespace-nowrap text-sm font-semibold tracking-wide ${
-                    active ? "text-gold-600" : "text-green-900 hover:text-gold-600"
+                  className={`nav-link whitespace-nowrap text-sm font-semibold tracking-wide ${
+                    active ? "is-active text-gold-600" : "text-green-900"
                   }`}
                 >
                   {link.label}
@@ -68,7 +68,7 @@ export function Header() {
             </Link>
             <button
               type="button"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-green-800/20 xl:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-green-800/20 transition hover:border-gold-500 hover:bg-cream xl:hidden"
               aria-expanded={open}
               aria-controls="mobile-nav"
               onClick={() => setOpen((value) => !value)}
@@ -92,7 +92,7 @@ export function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="rounded-xl px-3 py-2 font-semibold text-green-900 hover:bg-cream"
+                className="mobile-link rounded-xl px-3 py-2 font-semibold text-green-900"
                 onClick={() => setOpen(false)}
               >
                 {link.label}

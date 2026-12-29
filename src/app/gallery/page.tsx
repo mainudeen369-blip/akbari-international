@@ -44,7 +44,7 @@ export default function GalleryPage() {
       />
       <section className="container-page grid gap-4 py-16 sm:grid-cols-2 lg:grid-cols-3">
         {photos.map((photo) => (
-          <figure key={photo.src} className="overflow-hidden rounded-2xl bg-green-950">
+          <figure key={photo.src} data-reveal="scale" className="image-zoom overflow-hidden rounded-2xl bg-green-950">
             <Image
               src={photo.src}
               alt={photo.alt}

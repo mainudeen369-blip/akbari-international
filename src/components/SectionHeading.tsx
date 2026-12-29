@@ -12,11 +12,14 @@ export function SectionHeading({
   align?: "center" | "left";
 }) {
   return (
-    <div className={`max-w-3xl ${align === "left" ? "text-left" : "mx-auto text-center"}`}>
+    <div
+      data-reveal
+      className={`max-w-3xl ${align === "left" ? "text-left" : "mx-auto text-center"}`}
+    >
       <p
-        className={`text-xs font-bold uppercase tracking-[0.22em] ${
+        className={`label-glow text-xs font-bold uppercase tracking-[0.22em] ${
           light ? "text-gold-300" : "text-gold-600"
-        }`}
+        } ${align === "center" ? "justify-center" : ""}`}
       >
         {eyebrow}
       </p>

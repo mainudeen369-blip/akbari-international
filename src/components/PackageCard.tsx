@@ -12,8 +12,11 @@ export function PackageCard({ item }: { item: TravelPackage }) {
         : `/umrah/${item.slug}`;
 
   return (
-    <article className="card-lift overflow-hidden rounded-[1.5rem] border border-gold-500/20 bg-white shadow-sm">
-      <div className="relative h-56">
+    <article
+      data-reveal="scale"
+      className="card-lift group overflow-hidden rounded-[1.5rem] border border-gold-500/20 bg-white shadow-sm"
+    >
+      <div className="image-zoom relative h-56">
         <Image
           src={item.image}
           alt={item.imageAlt}
@@ -21,7 +24,7 @@ export function PackageCard({ item }: { item: TravelPackage }) {
           className="object-cover"
           sizes="(max-width: 768px) 100vw, 33vw"
         />
-        <span className="absolute left-4 top-4 rounded-full bg-green-950/85 px-3 py-1 text-xs font-bold uppercase tracking-wider text-gold-300">
+        <span className="absolute left-4 top-4 rounded-full bg-green-950/85 px-3 py-1 text-xs font-bold uppercase tracking-wider text-gold-300 transition group-hover:bg-gold-500 group-hover:text-green-950">
           {item.eyebrow}
         </span>
       </div>

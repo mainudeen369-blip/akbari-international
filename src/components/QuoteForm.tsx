@@ -44,11 +44,11 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
   return (
     <form
       onSubmit={onSubmit}
-      className={`relative z-10 rounded-[1.6rem] border border-gold-500/30 bg-white/95 p-5 shadow-[0_24px_60px_rgba(4,25,16,0.18)] backdrop-blur ${
+      className={`soft-card relative z-10 rounded-[1.6rem] border border-gold-500/30 bg-white/95 p-5 shadow-[0_24px_60px_rgba(4,25,16,0.18)] backdrop-blur ${
         compact ? "" : "md:p-6"
       }`}
     >
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
+      <p className="label-glow text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
         Free consultation
       </p>
       <h2 className="mt-2 font-display text-3xl text-green-900">Get a quick quote</h2>
@@ -56,11 +56,11 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
         Share your details and our team will call or WhatsApp you with the next steps.
       </p>
       <div className="mt-5 grid gap-3">
-        <label className="grid gap-1 text-sm font-semibold text-green-900">
+        <label className="form-label grid gap-1 text-sm font-semibold text-green-900">
           Full name
           <input className="input-field" name="name" required placeholder="Your name" />
         </label>
-        <label className="grid gap-1 text-sm font-semibold text-green-900">
+        <label className="form-label grid gap-1 text-sm font-semibold text-green-900">
           Phone number
           <input
             className="input-field"
@@ -71,16 +71,16 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
           />
         </label>
         <div className="grid gap-3 sm:grid-cols-2">
-          <label className="grid gap-1 text-sm font-semibold text-green-900">
+          <label className="form-label grid gap-1 text-sm font-semibold text-green-900">
             City
             <input className="input-field" name="city" placeholder="Mandya, Bengaluru..." />
           </label>
-          <label className="grid gap-1 text-sm font-semibold text-green-900">
+          <label className="form-label grid gap-1 text-sm font-semibold text-green-900">
             Travellers
             <input className="input-field" name="travellers" placeholder="2 adults" />
           </label>
         </div>
-        <label className="grid gap-1 text-sm font-semibold text-green-900">
+        <label className="form-label grid gap-1 text-sm font-semibold text-green-900">
           Select your package
           <select className="input-field" name="package" defaultValue={defaultPackage}>
             <option value="">Select package</option>
@@ -92,7 +92,7 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
           </select>
         </label>
         {!compact ? (
-          <label className="grid gap-1 text-sm font-semibold text-green-900">
+          <label className="form-label grid gap-1 text-sm font-semibold text-green-900">
             Message
             <textarea
               className="input-field min-h-24"

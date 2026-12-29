@@ -54,8 +54,8 @@ export default function ZiyaratPage() {
         />
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {places.map((place) => (
-            <article key={place.title} className="overflow-hidden rounded-[1.5rem] bg-white shadow-sm">
-              <div className="relative h-52">
+            <article key={place.title} data-reveal className="card-lift overflow-hidden rounded-[1.5rem] bg-white shadow-sm">
+              <div className="image-zoom relative h-52">
                 <Image src={place.image} alt={place.alt} fill className="object-cover" sizes="33vw" />
               </div>
               <div className="p-5">

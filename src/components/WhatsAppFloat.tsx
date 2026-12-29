@@ -5,7 +5,7 @@ export function WhatsAppFloat() {
     <div className="fixed bottom-4 right-4 z-40 flex flex-col gap-3 sm:bottom-5 sm:right-5">
       <a
         href="tel:+918197237901"
-        className="flex h-12 w-12 items-center justify-center rounded-full bg-green-800 text-white shadow-lg"
+        className="float-btn flex h-12 w-12 items-center justify-center rounded-full bg-green-800 text-white shadow-lg"
         aria-label="Call Akbari International"
       >
         <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" aria-hidden>
@@ -14,7 +14,7 @@ export function WhatsAppFloat() {
       </a>
       <a
         href={whatsappUrl("Assalamu alaikum, I would like to enquire about Hajj or Umrah packages.")}
-        className="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg"
+        className="float-btn whatsapp-pulse flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg"
         aria-label="Chat on WhatsApp"
         target="_blank"
         rel="noreferrer"

@@ -4,18 +4,18 @@ import { site } from "@/data/site";
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
-    <Link href="/" className="flex items-center gap-3" aria-label={site.name}>
+    <Link href="/" className="logo-lockup flex items-center gap-3" aria-label={site.name}>
       <Image
         src="/images/logo-mark.jpg"
         alt=""
         width={56}
         height={56}
-        className="h-11 w-11 shrink-0 rounded-full object-cover ring-2 ring-gold-500/70 sm:h-14 sm:w-14"
+        className="logo-mark h-11 w-11 shrink-0 rounded-full object-cover ring-2 ring-gold-500/70 sm:h-14 sm:w-14"
         priority
       />
       <span className="min-w-0 leading-tight">
         <span
-          className={`block whitespace-nowrap font-display text-base leading-none tracking-wide sm:text-xl ${light ? "text-white" : "text-green-900"}`}
+          className={`logo-title block whitespace-nowrap font-display text-base leading-none tracking-wide transition-colors sm:text-xl ${light ? "text-white" : "text-green-900"}`}
         >
           Akbari International
         </span>

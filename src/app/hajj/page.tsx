@@ -49,7 +49,7 @@ export default function HajjPage() {
             />
             <ul className="mt-8 grid gap-3">
               {sharedHajjIncludes.map((item) => (
-                <li key={item} className="rounded-2xl bg-white px-5 py-4 text-green-900">
+                <li key={item} className="soft-card rounded-2xl bg-white px-5 py-4 text-green-900">
                   {item}
                 </li>
               ))}
