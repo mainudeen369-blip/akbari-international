@@ -64,7 +64,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <JsonLd data={organizationJsonLd()} />
         <MotionRoot />
         <Header />
-        <main id="main" className="flex-1 pb-24">
+        <main id="main" className="flex-1 pb-36">
           {children}
         </main>
         <Footer />

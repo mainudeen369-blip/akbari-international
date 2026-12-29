@@ -43,6 +43,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-bottom: 6.5rem;
 }
 
 body {
@@ -183,7 +184,7 @@ img {
 .back-to-top {
   position: fixed;
   left: 16px;
-  bottom: 20px;
+  bottom: 88px;
   z-index: 45;
   display: grid;
   height: 44px;
@@ -564,19 +565,62 @@ html.js-motion [data-reveal].is-in {
   transform: translateX(4px);
 }
 
-.float-btn {
+.contact-dock {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 50;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid rgba(201, 162, 39, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 16px 40px rgba(4, 25, 16, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.contact-dock-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
   transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
+    transform 0.2s ease,
+    filter 0.2s ease;
 }
 
-.float-btn:hover {
-  transform: translateY(-4px) scale(1.06);
-  box-shadow: 0 14px 28px rgba(4, 25, 16, 0.28);
+.contact-dock-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
 }
 
-.whatsapp-pulse {
-  animation: pulse-ring 2.4s ease-out infinite;
+.contact-dock-call {
+  background: #0b3a28;
+}
+
+.contact-dock-wa {
+  background: #1fad54;
+}
+
+@media (max-width: 639px) {
+  .contact-dock {
+    right: 12px;
+    left: 12px;
+    bottom: 12px;
+    justify-content: stretch;
+  }
+
+  .contact-dock-btn {
+    flex: 1;
+  }
 }
 
 .skip-link {

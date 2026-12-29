@@ -37,7 +37,13 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
       .filter(Boolean)
       .join("\n");
 
-    window.open(whatsappUrl(text), "_blank", "noopener,noreferrer");
+    const url = whatsappUrl(text);
+    const popup = window.open(url, "_blank");
+    if (popup) {
+      popup.opener = null;
+    } else {
+      window.location.assign(url);
+    }
     setSent(true);
   }
 
@@ -102,14 +108,14 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
           </label>
         ) : null}
         <button type="submit" className="btn-gold mt-1 w-full">
-          Request free quote
+          Send quote on WhatsApp
         </button>
         <p className="text-center text-xs text-muted">
-          Your details open in WhatsApp so our team can reply directly.
+          Submitting opens WhatsApp with your details so our team can reply directly.
         </p>
         {sent ? (
           <p className="rounded-xl bg-green-800/10 px-3 py-2 text-sm text-green-800">
-            WhatsApp should now be open. If it did not open, call +91 81972 37901.
+            WhatsApp is opening with your quote request. If it did not open, call +91 81972 37901.
           </p>
         ) : null}
       </div>

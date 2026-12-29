@@ -81,7 +81,7 @@ export function Hero() {
         </div>
       ))}
       <div className="absolute inset-0 bg-gradient-to-r from-green-950/78 via-green-950/48 to-green-950/28" />
-      <div className="container-page relative grid items-center gap-8 py-16 pb-28 lg:grid-cols-[1.15fr_0.85fr] lg:py-24">
+      <div className="container-page relative grid items-center gap-8 py-16 pb-36 lg:grid-cols-[1.15fr_0.85fr] lg:py-24 lg:pb-36">
         <div key={slide.title} className="hero-copy max-w-2xl">
           <p className="label-glow text-sm font-bold uppercase tracking-[0.22em] text-gold-300">
             {slide.eyebrow}
