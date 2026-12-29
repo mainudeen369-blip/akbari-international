@@ -70,7 +70,7 @@ export default async function HajjDetailPage({ params }: Props) {
       <section className="container-page grid gap-10 py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
           <p className="text-sm uppercase tracking-[0.18em] text-gold-600">{item.priceNote}</p>
-          <p className="font-display text-5xl text-green-900">
+          <p className="heading-glow font-display text-5xl text-green-900">
             {item.price ? formatInr(item.price) : "Enquire"}
           </p>
           <p className="mt-2 text-muted">Departure: {item.departure}</p>
@@ -82,19 +82,19 @@ export default async function HajjDetailPage({ params }: Props) {
               Hotels: {item.hotels.join(" · ")}
             </p>
           ) : null}
-          <h2 className="mt-10 font-display text-4xl text-green-900">Itinerary</h2>
+          <h2 className="heading-glow mt-10 font-display text-4xl text-green-900">Itinerary</h2>
           <ol className="mt-6 space-y-4">
             {item.itinerary.map((step, index) => (
               <li key={step.title} className="rounded-2xl border border-gold-500/20 bg-white p-5">
                 <p className="text-xs font-bold uppercase tracking-wider text-gold-600">
                   Step {index + 1}
                 </p>
-                <h3 className="mt-1 font-display text-2xl text-green-900">{step.title}</h3>
+                <h3 className="heading-glow mt-1 font-display text-2xl text-green-900">{step.title}</h3>
                 <p className="mt-2 text-sm leading-7 text-muted">{step.detail}</p>
               </li>
             ))}
           </ol>
-          <h2 className="mt-10 font-display text-4xl text-green-900">Package includes</h2>
+          <h2 className="heading-glow mt-10 font-display text-4xl text-green-900">Package includes</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {item.includes.map((include) => (
               <li key={include} className="rounded-xl bg-cream px-4 py-3 text-sm text-green-900">

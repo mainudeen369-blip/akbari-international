@@ -30,7 +30,7 @@ export function PackageCard({ item }: { item: TravelPackage }) {
       </div>
       <div className="space-y-4 p-5">
         <div>
-          <h3 className="font-display text-3xl text-green-900">{item.shortName}</h3>
+          <h3 className="heading-glow font-display text-3xl text-green-900">{item.shortName}</h3>
           <p className="mt-2 text-sm leading-6 text-muted">{item.summary}</p>
         </div>
         <ul className="space-y-1 text-sm text-green-900">

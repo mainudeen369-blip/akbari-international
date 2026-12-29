@@ -89,7 +89,7 @@ export function Hero() {
           <h1 className="sr-only">
             Akbari International Hajj and Umrah packages from Karnataka
           </h1>
-          <p className="mt-4 font-display text-5xl leading-[1.05] sm:text-6xl">
+          <p className="heading-glow heading-glow-light mt-4 font-display text-5xl leading-[1.05] sm:text-6xl">
             {slide.title}
           </p>
           <p className="mt-5 max-w-xl text-base leading-8 text-white/85 sm:text-lg">
@@ -133,9 +133,7 @@ export function Hero() {
             </div>
           </div>
         </div>
-        <div data-reveal="right">
-          <QuoteForm compact />
-        </div>
+        <QuoteForm compact />
       </div>
     </section>
   );

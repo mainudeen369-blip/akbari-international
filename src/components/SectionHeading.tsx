@@ -24,8 +24,8 @@ export function SectionHeading({
         {eyebrow}
       </p>
       <h2
-        className={`mt-3 font-display text-4xl sm:text-5xl ${
-          light ? "text-white" : "text-green-900"
+        className={`heading-glow mt-3 font-display text-4xl sm:text-5xl ${
+          light ? "heading-glow-light text-white" : "text-green-900"
         }`}
       >
         {title}

@@ -59,7 +59,7 @@ export default function ZiyaratPage() {
                 <Image src={place.image} alt={place.alt} fill className="object-cover" sizes="33vw" />
               </div>
               <div className="p-5">
-                <h2 className="font-display text-3xl text-green-900">{place.title}</h2>
+                <h2 className="heading-glow font-display text-3xl text-green-900">{place.title}</h2>
                 <p className="mt-2 text-sm leading-7 text-muted">{place.text}</p>
               </div>
             </article>

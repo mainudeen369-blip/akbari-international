@@ -51,7 +51,7 @@ export function QuoteForm({ defaultPackage = "", compact = false }: QuoteFormPro
       <p className="label-glow text-xs font-bold uppercase tracking-[0.2em] text-gold-600">
         Free consultation
       </p>
-      <h2 className="mt-2 font-display text-3xl text-green-900">Get a quick quote</h2>
+      <h2 className="heading-glow mt-2 font-display text-3xl text-green-900">Get a quick quote</h2>
       <p className="mt-2 text-sm leading-6 text-muted">
         Share your details and our team will call or WhatsApp you with the next steps.
       </p>

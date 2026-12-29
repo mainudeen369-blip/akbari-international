@@ -27,7 +27,7 @@ export default function ContactPage() {
       <section className="container-page grid gap-10 py-16 lg:grid-cols-[0.9fr_1.1fr]">
         <div className="space-y-6">
           <div data-reveal className="soft-card rounded-[1.5rem] bg-white p-6">
-            <h2 className="font-display text-3xl text-green-900">Phone and WhatsApp</h2>
+            <h2 className="heading-glow font-display text-3xl text-green-900">Phone and WhatsApp</h2>
             <p className="mt-3">
               <a href={`tel:${site.phones[0].tel}`} className="font-semibold text-green-800">
                 {site.phones[0].display}
@@ -53,7 +53,7 @@ export default function ContactPage() {
               <p className="label-glow text-xs font-bold uppercase tracking-[0.18em] text-gold-600">
                 {office.role}
               </p>
-              <h2 className="mt-2 font-display text-3xl text-green-900">{office.city}</h2>
+              <h2 className="heading-glow mt-2 font-display text-3xl text-green-900">{office.city}</h2>
               <p className="mt-3 text-sm leading-7 text-muted">{office.address}</p>
               <a
                 href={mapsUrl(office.mapsQuery)}

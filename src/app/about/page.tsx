@@ -59,7 +59,7 @@ export default function AboutPage() {
         <div className="container-page grid gap-6 md:grid-cols-3">
           {site.values.map((value) => (
             <article key={value} data-reveal className="soft-card rounded-[1.5rem] bg-white p-8 text-center">
-              <h2 className="font-display text-4xl text-green-900">{value}</h2>
+              <h2 className="heading-glow font-display text-4xl text-green-900">{value}</h2>
               <p className="mt-3 text-sm leading-7 text-muted">
                 {value === "Patience"
                   ? "We take time to explain the itinerary, documents and daily rhythm of the journey."

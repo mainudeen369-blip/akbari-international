@@ -55,19 +55,19 @@ export default async function UmrahDetailPage({ params }: Props) {
           <p className="mt-2 text-muted">
             {item.duration} · Departure: {item.departure}
           </p>
-          <h2 className="mt-10 font-display text-4xl text-green-900">How the journey flows</h2>
+          <h2 className="heading-glow mt-10 font-display text-4xl text-green-900">How the journey flows</h2>
           <ol className="mt-6 space-y-4">
             {item.itinerary.map((step, index) => (
               <li key={step.title} className="rounded-2xl border border-gold-500/20 bg-white p-5">
                 <p className="text-xs font-bold uppercase tracking-wider text-gold-600">
                   Step {index + 1}
                 </p>
-                <h3 className="mt-1 font-display text-2xl text-green-900">{step.title}</h3>
+                <h3 className="heading-glow mt-1 font-display text-2xl text-green-900">{step.title}</h3>
                 <p className="mt-2 text-sm leading-7 text-muted">{step.detail}</p>
               </li>
             ))}
           </ol>
-          <h2 className="mt-10 font-display text-4xl text-green-900">Typically included</h2>
+          <h2 className="heading-glow mt-10 font-display text-4xl text-green-900">Typically included</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {item.includes.map((include) => (
               <li key={include} className="rounded-xl bg-cream px-4 py-3 text-sm text-green-900">

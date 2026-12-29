@@ -16,7 +16,7 @@ export function Footer() {
           <p className="text-sm text-gold-300">{site.motto}</p>
         </div>
         <div>
-          <h2 className="font-display text-2xl text-gold-300">Explore</h2>
+          <h2 className="heading-glow heading-glow-light font-display text-2xl text-gold-300">Explore</h2>
           <ul className="mt-4 space-y-2 text-sm">
             {navLinks.map((link) => (
               <li key={link.href}>
@@ -38,7 +38,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="font-display text-2xl text-gold-300">Packages</h2>
+          <h2 className="heading-glow heading-glow-light font-display text-2xl text-gold-300">Packages</h2>
           <ul className="mt-4 space-y-2 text-sm">
             <li>
               <Link href="/hajj/akbari-golden-hajj-2027" className="footer-link">
@@ -73,7 +73,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="font-display text-2xl text-gold-300">Contact</h2>
+          <h2 className="heading-glow heading-glow-light font-display text-2xl text-gold-300">Contact</h2>
           <ul className="mt-4 space-y-3 text-sm leading-6 text-cream/85">
             <li>
               <a href={`tel:${site.phones[0].tel}`} className="footer-link">

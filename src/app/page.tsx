@@ -121,7 +121,7 @@ export default function HomePage() {
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             {reasons.map((reason) => (
               <div key={reason.title} data-reveal className="soft-card rounded-2xl border border-gold-500/20 bg-white p-5">
-                <h3 className="font-display text-2xl text-green-900">{reason.title}</h3>
+                <h3 className="heading-glow font-display text-2xl text-green-900">{reason.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-muted">{reason.text}</p>
               </div>
             ))}
@@ -163,7 +163,7 @@ export default function HomePage() {
               <p className="label-glow text-xs font-bold uppercase tracking-[0.18em] text-gold-600">
                 {office.role}
               </p>
-              <h3 className="mt-2 font-display text-3xl text-green-900">{office.city}</h3>
+              <h3 className="heading-glow mt-2 font-display text-3xl text-green-900">{office.city}</h3>
               <p className="mt-3 text-sm leading-7 text-muted">{office.address}</p>
               <a
                 href={mapsUrl(office.mapsQuery)}

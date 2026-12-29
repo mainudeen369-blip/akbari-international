@@ -49,7 +49,7 @@ export function PageHero({
         <p className="label-glow text-xs font-bold uppercase tracking-[0.22em] text-gold-300">
           {eyebrow}
         </p>
-        <h1 className="hero-copy mt-4 font-display text-5xl sm:text-6xl">{title}</h1>
+        <h1 className="heading-glow heading-glow-light hero-copy mt-4 font-display text-5xl sm:text-6xl">{title}</h1>
         <p className="mt-5 text-lg leading-8 text-white/85">{text}</p>
       </div>
     </section>
